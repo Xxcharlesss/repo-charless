@@ -11,13 +11,13 @@ own idenity, repositories and configurations.
 
 Philosophy 
 
--Minimalism
--Open source
--Transparency
--User control
--Advanced installation
--Source based package development 
--Long term maintainability
+-Minimalism      
+-Open source      
+-Transparency      
+-User control      
+-Advanced installation      
+-Source based package development       
+-Long term maintainability      
 
 Features 
 

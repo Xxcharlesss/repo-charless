@@ -21,12 +21,12 @@ Philosophy
 
 Features 
 
--Void Linux package ecosystem
--Custom system configuration 
--Custom bash environment 
--Independent packages repo (planned in work right now)
--Custom iso (not ready for publish)
--Modular installation 
+-Void Linux package ecosystem      
+-Custom system configuration       
+-Custom bash environment       
+-Independent packages repo (planned in work right now)      
+-Custom iso (not ready for publish)      
+-Modular installation       
 
 Development 
 
@@ -34,12 +34,12 @@ Linuxhole is currently under development
 
 The initial development focuses on: 
 
-1 Understanding the Void Linux build system
-2 Building the base-system from source 
-3 Learning XBPS and xbps-src
-4 Creating custom systems configurations 
-5 Developing custom packages
-6 Preparing an independent installaton image
+1 Understanding the Void Linux build system      
+2 Building the base-system from source       
+3 Learning XBPS and xbps-src      
+4 Creating custom systems configurations       
+5 Developing custom packages      
+6 Preparing an independent installaton image      
 
 Contributing 
 

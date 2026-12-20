@@ -1,4 +1,4 @@
-linux hole is a un officia branch of void linux which heavy based around compiling from
+linux hole is a unofficial branch of void linux which heavy based around compiling from
 source. 
 for now linux hole is just a hobby project but I belive that one day linux hole
 will going to be official linux distrbution. 

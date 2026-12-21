@@ -13,9 +13,9 @@ or compilation framework
 
 The build environment should run:
 
--x86_64 architecture 
--glibc (musl not suported yet)
--uefi or bios boot 
+-x86_64 architecture       
+-glibc (musl not suported yet)      
+-uefi or bios boot         
 
 a Working internet connection is required to retrive source archives, repositorys meta data and build
 dependencis. You can connect to wifi bu running:
@@ -30,7 +30,7 @@ it provides required tools for bootsraping and building packages from source.
 
 Installation:
 
-sudo xbps-install -Suy linux-hole-build-base
+sudo xbps-install -Suy linux-hole-build-base        
 
 Package is distributed through public linux hole binary repository
 
@@ -42,20 +42,20 @@ make one 128m partition for boot, make swap partition, then make 2 partitions th
 5.Making file systems 
 now you need to make file systems for your partitions:
 
-mkfs.vfat /dev/sda1 && mkdir -p /mnt/boot/efi
-mkswap /dev/sda2 && swapon /dev/sda2 
-mkfs.ext4 /dev/sda3 && mount /dev/sda3 /mnt
-mkdir -p /mnt/build
-mkfs.xfs /dev/sda4 && mount /dev/sda4 /mnt/build
-mount /dev/sda1 /mnt/boot/efi
-chown -R anon:anon /mnt/build
+mkfs.vfat /dev/sda1 && mkdir -p /mnt/boot/efi        
+mkswap /dev/sda2 && swapon /dev/sda2         
+mkfs.ext4 /dev/sda3 && mount /dev/sda3 /mnt        
+mkdir -p /mnt/build        
+mkfs.xfs /dev/sda4 && mount /dev/sda4 /mnt/build        
+mount /dev/sda1 /mnt/boot/efi        
+chown -R anon:anon /mnt/build        
 
 6.Obtaining void-packages:
 
-su anon
-cd /mnt/build
-git clone https://github.com/void-linux/void-packages.git
-cd void-packages
+su anon        
+cd /mnt/build        
+git clone https://github.com/void-linux/void-packages.git        
+cd void-packages        
 
 7.Next step
 

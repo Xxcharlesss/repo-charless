@@ -26,3 +26,15 @@ the project curently focuses on
 - System configuration
 - Documentation 
 - Building system form source 
+
+Understanding xbps-src
+
+xbps-src is a native Void Linux source package builder.
+
+It retrives upstream source archives, verifies checkums,prepares dependencis, compiles
+software and generates binary XBPS packages
+
+
+the heart of Hole Linux is .bashrc the most important functions are there and you need to write them 
+yourself 
+

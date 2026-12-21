@@ -37,7 +37,7 @@ Package is distributed through public linux hole binary repository
 4.Partitioning the disk 
 you nedd to partition the disk to 4 partitions the best tool for this is cfdisk.
 make one 128m partition for boot, make swap partition, then make 2 partitions the same size for /mnt and 
-/mnt/boot 
+/mnt/build
 
 5.Making file systems 
 now you need to make file systems for your partitions:

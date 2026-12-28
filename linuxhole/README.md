@@ -53,4 +53,4 @@ Individual components retain thier respective licenses.
 Credits 
 
 Linux Hole is built upon the work of the 
-Void Linux (https://voidlinux.org) community and Xxcharlesss development    
+Void Linux (https://voidlinux.org) community and Xxcharlesss, flafi development    
